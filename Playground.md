@@ -21,10 +21,10 @@ __Written by__
 # Table of Contents
 
 1. Introduction
-	a. What is Crypti
-	b. Technical Background
-	c. Key Innovation Factors
-	d. Crypti Components
+	1. What is Crypti
+	2. Technical Background
+	3. Key Innovation Factors
+	4. Crypti Components
 2. Clients
 	a. Crypti (Lite Client)
 	b. Crypti: Delegate & Developer Edition (Full Client)
