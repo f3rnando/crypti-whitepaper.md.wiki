@@ -38,15 +38,15 @@ __Written by__
 	b. Contacts
 	c. Multi-signatures
 5. Decentralized Applications
-	a. Virtual Machine
-	b. Dapps
-	c. Dapps Development
-	d. Dapps Computation
-	e. Dapps Consensus
-	f. Dapps Master Nodes
-	g. Dapps Storage
-	h. Dapps Deposits / Withdrawals
-	i. Dapps Tokens
+	1. Virtual Machine
+	2. Dapps
+	1. Dapps Development
+	1. Dapps Computation
+	1. Dapps Consensus
+	1. Dapps Master Nodes
+	1. Dapps Storage
+	1. Dapps Deposits / Withdrawals
+	1. Dapps Tokens
 6. Sources
 
 
