@@ -26,13 +26,13 @@ __Written by__
 	3. Key Innovation Factors
 	4. Crypti Components
 2. Clients
-	a. Crypti (Lite Client)
-	b. Crypti: Delegate & Developer Edition (Full Client)
-	c. Mobile Client
+	1. Crypti (Lite Client)
+	2. Crypti: Delegate & Developer Edition (Full Client)
+	3. Mobile Client
 3. Consensus
-	a. Delegates
-	b. Network fees
-	c. Peer-to-Peer
+	A. Delegates
+	B. Network fees
+	C. Peer-to-Peer
 4. Core Features
 	a. Usernames
 	b. Contacts
